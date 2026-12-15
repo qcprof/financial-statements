@@ -10,14 +10,14 @@ function Home() {
 				<p>Financial statements</p>
 			</header>
 			<p>
-				Kissena Baked Goods is a bakery in{" "}
+				Kissena Baked Goods is a bakery in Astoria, Queens, New York.{" "}
 				<a
-					href="https://en.wikipedia.org/wiki/Astoria,_Queens"
+					href="https://db-sales-sage.vercel.app/"
 					target="_blank"
 					rel="noopener noreferrer"
 					className="underline"
 				>
-					Astoria, Queens, New York
+					DB Sales
 				</a>
 				. It sells a wholesale line and accepts custom cake orders, including
 				weddings. <span>(The location link opens a new tab.)</span>
